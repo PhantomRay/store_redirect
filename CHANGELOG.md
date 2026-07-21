@@ -1,3 +1,8 @@
+## Unreleased
+
+* Added Swift Package Manager support for iOS and removed CocoaPods support.
+* Updated the minimum supported versions to Flutter 3.44, Dart 3, and iOS 13.
+
 ## 2.0.4
 
 ¯ Added support for Flutter 3.29.0 (removed `registerWith`, thanks to @Eufranio)
